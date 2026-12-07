@@ -15,7 +15,7 @@
           {{ if $key.svg }}
             {{ $key.svg | safeHTML }}
           {{ else }}
-            {{ index $.Site.Data.svg $key.name | safeHTML }}
+            {{ index hugo.Data.svg $key.name | safeHTML }}
           {{ end }}
           </a>
         {{ end }}
